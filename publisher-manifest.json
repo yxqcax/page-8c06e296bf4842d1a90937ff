@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "aa631e037a6ecb3502683cf1",
+  "owner": "yxqcax",
+  "repo": "page-8c06e296bf4842d1a90937ff",
+  "title": "TG号批发",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8c06e296bf4842d1a90937ff",
+      "a": "TG号批发",
+      "b": "",
+      "entity": "TG号批发",
+      "brand": "TG号批发",
+      "separator": "",
+      "path": "index.html",
+      "hash": "3035ace0484bd420e2b78f6aeec8fcd1a4361889984ae86b84c3b7a137320fcd",
+      "content": {
+        "keyword1": "TG号批发",
+        "keyword2": "",
+        "primary_entity": "TG号批发",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "TG号批发提供专业VPN加速器服务，100GB起极速流量包，支持多设备在线，官网客户端下载，解锁流媒体，享受稳定高速网络",
+          "AI_DESCRIPTION": "TG号批发提供专业VPN加速器服务，100GB起极速流量包，支持多设备在线，官网客户端下载，解锁流媒体，享受稳定高速网络"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --deep-blue: #0a2540;\n            --cyan: #00d4ff;\n        }\n        * { margin:0; padding:0; box-sizing:border-box; }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background: var(--deep-blue);\n            color: #fff;\n            line-height: 1.6;\n            font-size: 16px;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        h1 {\n            font-size: 2.8rem;\n            text-align: center;\n            margin-bottom: 20px;\n            color: var(--cyan);\n        }\n        .hero {\n            text-align: center;\n            margin-bottom: 60px;\n            padding: 40px 20px;\n            background: linear-gradient(135deg, #0a2540 0%, #1e3a5f 100%);\n            border-radius: 16px;\n        }\n        .hero h2 {\n            font-size: 1.8rem;\n            margin-bottom: 16px;\n            color: #fff;\n        }\n        .plans {\n            display: flex;\n            flex-direction: column;\n            gap: 24px;\n            margin-bottom: 60px;\n        }\n        .plan-card {\n            background: #112a4a;\n            border-radius: 12px;\n            padding: 32px 24px;\n            border: 2px solid #00d4ff;\n            position: relative;\n        }\n        .plan-card.flagship {\n            border-color: var(--cyan);\n            box-shadow: 0 0 20px rgba(0,212,255,0.3);\n        }\n        .plan-name {\n            font-size: 1.5rem;\n            margin-bottom: 8px;\n            color: var(--cyan);\n        }\n        .price {\n            font-size: 1.8rem;\n            font-weight: bold;\n            margin-bottom: 16px;\n        }\n        .annual {\n            color: #aaa;\n            font-size: 1rem;\n            margin-bottom: 20px;\n        }\n        .features {\n            list-style: none;\n        }\n        .features li {\n            padding: 8px 0;\n            position: relative;\n            padding-left: 28px;\n        }\n        .features li:before {\n            content: \"✓\";\n            position: absolute;\n            left: 0;\n            color: var(--cyan);\n        }\n        .faq {\n            margin-bottom: 40px;\n        }\n        details {\n            background: #112a4a;\n            margin-bottom: 12px;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 18px 24px;\n            font-weight: bold;\n            cursor: pointer;\n            background: #0a2540;\n        }\n        .summary-content {\n            padding: 18px 24px;\n            background: #112a4a;\n        }\n        footer {\n            text-align: center;\n            padding: 40px 20px;\n            color: #aaa;\n            font-size: 0.9rem;\n        }\n        @media (min-width: 768px) {\n            main { padding: 40px 20px; }\n            h1 { font-size: 3.2rem; }\n            .plans { flex-direction: row; gap: 24px; }\n            .plan-card { flex: 1; }\n        }\n    </style>\n\n\n    <main>\n        <h1>TG号批发</h1>\n        \n        <div class=\"hero\">\n            <h2>专业VPN加速器 | 高速流量包</h2>\n            <p>TG号批发为您提供稳定可靠的网络加速服务，100GB起极速流量，支持多设备在线，官方客户端直达下载，解锁流媒体畅享高清。</p>\n            <a href=\"#plans\">立即查看套餐</a>\n        </div>\n\n        <section id=\"plans\" class=\"plans\">\n            <h2>套餐选择</h2>\n            \n            <div class=\"plan-card\">\n                <div class=\"plan-name\">基础版</div>\n                <div class=\"price\">¥15/月</div>\n                <div class=\"annual\">按年付仅需 ¥150/年</div>\n                <ul class=\"features\">\n                    <li>每月 100GB 极速流量</li>\n                    <li>支持 3 台设备同时在线</li>\n                    <li>解锁基础流媒体</li>\n                    <li>普通线路节点池</li>\n                </ul>\n            </div>\n            \n            <div class=\"plan-card flagship\">\n                <div class=\"plan-name\">旗舰版</div>\n                <div class=\"price\">¥35/月</div>\n                <div class=\"annual\">按年付仅需 ¥350/年</div>\n                <ul class=\"features\">\n                    <li>每月 300GB 极速流量</li>\n                    <li>支持 5 台设备同时在线</li>\n                    <li>全节点原生流媒体解锁</li>\n                    <li>IPLC 专线游戏加速优化</li>\n                    <li>7x24 优先工单支持</li>\n                </ul>\n            </div>\n            \n            <div class=\"plan-card\">\n                <div class=\"plan-name\">团队版</div>\n                <div class=\"price\">¥85/月</div>\n                <div class=\"annual\">按年付仅需 ¥850/年</div>\n                <ul class=\"features\">\n                    <li>每月 1000GB 极速流量</li>\n                    <li>支持 20 台设备同时在线</li>\n                    <li>VIP 专属高带宽节点</li>\n                    <li>支持企业定制路由</li>\n                    <li>专属客户经理服务</li>\n                </ul>\n            </div>\n        </section>\n\n        <section>\n            <h2>使用流程</h2>\n            <ol>\n                <li>\n                    <span>1</span>\n                    <div>\n                        <strong>选择套餐</strong><br>\n                        根据需求选择基础版、旗舰版或团队版\n                    </div>\n                </li>\n                <li>\n                    <span>2</span>\n                    <div>\n                        <strong>支付订阅</strong><br>\n                        支持月付及年付，官方渠道安全快捷\n                    </div>\n                </li>\n                <li>\n                    <span>3</span>\n                    <div>\n                        <strong>下载客户端</strong><br>\n                        <a href=\"#\">官网客户端下载</a>\n                    </div>\n                </li>\n                <li>\n                    <span>4</span>\n                    <div>\n                        <strong>激活使用</strong><br>\n                        输入TG号完成验证，享受加速服务\n                    </div>\n                </li>\n                <li>\n                    <span>5</span>\n                    <div>\n                        <strong>畅享网络</strong><br>\n                        高速稳定连接，解锁全网内容\n                    </div>\n                </li>\n            </ol>\n        </section>\n\n        <section class=\"faq\">\n            <h2>常见问题</h2>\n            \n            <details>\n                <summary>TG号批发是什么？</summary>\n                <div class=\"summary-content\">TG号批发是专业VPN加速器品牌，提供高速流量包和客户端下载服务，帮助用户实现稳定网络加速和流媒体解锁。</div>\n            </details>\n            \n            <details>\n                <summary>支持多少台设备同时在线？</summary>\n                <div class=\"summary-content\">基础版支持3台，旗舰版支持5台，团队版支持20台，满足家庭和企业需求。</div>\n            </details>\n            \n            <details>\n                <summary>流量包如何使用？</summary>\n                <div class=\"summary-content\">每月流量在客户端中实时统计，超出部分可自动续费或升级套餐，确保持续高速体验。</div>\n            </details>\n            \n            <details>\n                <summary>官网如何下载客户端？</summary>\n                <div class=\"summary-content\">访问官网即可下载官方客户端，安装后使用TG号验证激活，安全可靠。</div>\n            </details>\n            \n            <details>\n                <summary>年付比月付划算吗？</summary>\n                <div class=\"summary-content\">年付仅需对应月付金额的1/12，性价比更高，适合长期使用用户。</div>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2025 TG号批发 官网客户端下载 | 机场订阅 | 流量包加速</p>\n        <p>友情链接： <a href=\"#\">TG号批发官网</a></p>\n    </footer>\n\n",
+          "hash": "ea86393d1504a770dd3417c1520960e9b6de211bc36681c6aac5350b6d36e4d6",
+          "seo": {
+            "title": "TG号批发 | VPN加速器 高速流量包 官方客户端下载",
+            "keywords": "TG号批发, VPN加速器, 机场订阅, 客户端下载, 流量包, 高速网络",
+            "description": "TG号批发提供专业VPN加速器服务，100GB起极速流量包，支持多设备在线，官网客户端下载，解锁流媒体，享受稳定高速网络"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cqzwj.cn",
+    "host": "p-0d8f07fc31.cqzwj.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "38912c13178a9922f826b252d8a0f774d77a921733d6a980be647fe75b5cceb8",
+    "sitemap.xml": "815e39b959a3898081c0ab4aa47108ec560edca6fceebba79e8445a4714c8af2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "422024a6b4bbb60d6760ae0e40f64e895ce2003afe2bbe113d4057aaf6fb77fe",
+    "robots.txt": "f4c01e6b0b31d2a4e2f9f9222d8b781e1553ddb5f4a14366ef1df12e890cf628",
+    "27ad76c3fe44caee2b6a2adefcb2a575.txt": "8b2616e62d368fd210605f9dac6b3b3f7d8256da47f0ecdd7eabab5c77259bb8"
+  },
+  "revision": "ffbb2d1e162dccec8a5800a7111693370fa8f9bdaa4736cea4e0b8775cdfdfaf"
+}
